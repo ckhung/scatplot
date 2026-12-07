@@ -23,15 +23,9 @@
       ]
     },
     "maintrace": {
-      "xaxis": {
-        "expr": "coding_score"
-      },
-      "yaxis": {
-        "expr": "intelligence_agent_score"
-      },
-      "size": {
-        "expr": "40/sqrt(sqrt(output+input*0.2))"
-      },
+      "xaxis": { "expr": "coding_score" },
+      "yaxis": { "expr": "intelligence_agent_score" },
+      "size": { "expr": "20/sqrt(output+input*0.2)" },
       "maintext": "model_id",
       "hovertext": "${model_id}<br />${provider}<br />${country}<br />${aa_openness}<br />price: ${input}, ${output}",
       "color": {
