@@ -1,0 +1,61 @@
+{
+  "source": {
+    "csv": "llm/or26b.csv",
+    "textcols": [
+      "provider",
+      "model_id",
+      "country"
+    ],
+    "pkey": "model_id"
+  },
+  "plotly": {
+    "layout": {
+      "title": "OpenRouter 模型比較， 26b 版",
+      "shapes": [
+        {
+          "type": "shape",
+          "path": "M 100 100 L 80 100 L 100 80 Z",
+          "line": {
+            "color": "#c00000",
+            "width": 2
+          }
+        }
+      ]
+    },
+    "maintrace": {
+      "xaxis": {
+        "expr": "coding_score"
+      },
+      "yaxis": {
+        "expr": "intelligence_agent_score"
+      },
+      "size": {
+        "expr": "40/sqrt(sqrt(output+input*0.2))"
+      },
+      "maintext": "model_id",
+      "hovertext": "${model_id}<br />${provider}<br />${country}<br />${aa_openness}<br />price: ${input}, ${output}",
+      "color": {
+        "default": "#444",
+        "colname": "provider",
+        "palette": {
+          "anthropic": "#269B62",
+          "deepseek": "#D94B4B",
+          "google": "#3979D6",
+          "openai": "#2862A8",
+          "meta": "#558BD0",
+          "qwen": "#C83248",
+          "x-ai": "#6484C4",
+          "z-ai": "#E05252",
+          "tencent": "#B8323E",
+          "xiaomi": "#E66A72",
+          "minimax": "#C65B42",
+          "moonshotai": "#D47A55",
+          "upstage": "#369B8B",
+          "thinkingmachines": "#477DAD",
+          "nvidia": "#347B55",
+          "mistralai": "#368B55"
+        }
+      }
+    }
+  }
+}
