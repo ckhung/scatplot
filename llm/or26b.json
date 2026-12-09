@@ -10,7 +10,7 @@
   },
   "plotly": {
     "layout": {
-      "title": "OpenRouter 模型比較， 26b 版",
+      "title": "OpenRouter 模型比較， 26b 版 (詳見 <a href='https://github.com/ckhung/orbm2sql'>orbm2sql</a>)",
       "shapes": [
         {
           "type": "shape",
